@@ -1,1 +1,44 @@
-<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1.0'><title>Calculator Pro</title><link rel='stylesheet' href='style.css'></head><body><div class='calculator'><button class='theme-btn' onclick='toggleTheme()'>🌙 Theme</button><h1>Calculator Pro</h1><input id='display' readonly><div id='buttons' class='buttons'></div><div id='history' class='history'></div></div><script src='script.js'></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Calculator Pro — a responsive scientific calculator.">
+  <title>Calculator Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <section class="calculator" aria-label="Calculator">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">SMART TOOLS</p>
+          <h1>Calculator <span>Pro</span></h1>
+        </div>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch theme">☼</button>
+      </header>
+
+      <section class="screen" aria-label="Calculator display">
+        <div id="expression" class="expression" aria-live="polite"></div>
+        <input id="display" class="display" type="text" value="0" readonly aria-label="Result" />
+        <div class="screen-footer"><span id="memory-status">Ready</span><span>DEG</span></div>
+      </section>
+
+      <section id="buttons" class="buttons" aria-label="Calculator keys"></section>
+
+      <section class="history-panel">
+        <div class="history-heading">
+          <h2>Recent calculations</h2>
+          <button id="clear-history" class="text-button" type="button">Clear</button>
+        </div>
+        <ol id="history" class="history-list" aria-live="polite">
+          <li class="empty-history">Your calculations will appear here.</li>
+        </ol>
+      </section>
+      <p class="keyboard-hint">Keyboard supported · Enter to calculate · Esc to clear</p>
+    </section>
+  </main>
+</body>
+</html>
